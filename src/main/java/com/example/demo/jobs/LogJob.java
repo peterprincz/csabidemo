@@ -14,6 +14,9 @@ public class LogJob {
 
     @Scheduled(cron = "*/15 * * * * *")
     public void run() {
+
+        log.info("Hello world!");
+
         // job logic here
         String randomUserName = UsernameGenerator.generate(10);
         log.debug(randomUserName + " did something");
